@@ -6,11 +6,34 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E63906302ECA093D00235330 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E639062F2ECA093D00235330 /* AppDelegate.swift */; };
+		E63906322ECA093F00235330 /* StatusBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E63906312ECA093F00235330 /* StatusBarController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E63906272ECA080E00235330 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E6C7206C2EC9FFB70012AE18 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E6C720732EC9FFB70012AE18;
+			remoteInfo = ShuttleSwift;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
+		E63906232ECA080E00235330 /* ShuttleSwiftTest.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ShuttleSwiftTest.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E639062F2ECA093D00235330 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		E63906312ECA093F00235330 /* StatusBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarController.swift; sourceTree = "<group>"; };
 		E6C720742EC9FFB70012AE18 /* ShuttleSwift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShuttleSwift.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		E63906242ECA080E00235330 /* ShuttleSwiftTest */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ShuttleSwiftTest;
+			sourceTree = "<group>";
+		};
 		E6C720762EC9FFB70012AE18 /* ShuttleSwift */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = ShuttleSwift;
@@ -19,6 +42,13 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		E63906202ECA080E00235330 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		E6C720712EC9FFB70012AE18 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -33,7 +63,10 @@
 			isa = PBXGroup;
 			children = (
 				E6C720762EC9FFB70012AE18 /* ShuttleSwift */,
+				E63906242ECA080E00235330 /* ShuttleSwiftTest */,
 				E6C720752EC9FFB70012AE18 /* Products */,
+				E639062F2ECA093D00235330 /* AppDelegate.swift */,
+				E63906312ECA093F00235330 /* StatusBarController.swift */,
 			);
 			sourceTree = "<group>";
 		};
@@ -41,6 +74,7 @@
 			isa = PBXGroup;
 			children = (
 				E6C720742EC9FFB70012AE18 /* ShuttleSwift.app */,
+				E63906232ECA080E00235330 /* ShuttleSwiftTest.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,6 +82,29 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		E63906222ECA080E00235330 /* ShuttleSwiftTest */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E63906292ECA080E00235330 /* Build configuration list for PBXNativeTarget "ShuttleSwiftTest" */;
+			buildPhases = (
+				E639061F2ECA080E00235330 /* Sources */,
+				E63906202ECA080E00235330 /* Frameworks */,
+				E63906212ECA080E00235330 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E63906282ECA080E00235330 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E63906242ECA080E00235330 /* ShuttleSwiftTest */,
+			);
+			name = ShuttleSwiftTest;
+			packageProductDependencies = (
+			);
+			productName = ShuttleSwiftTest;
+			productReference = E63906232ECA080E00235330 /* ShuttleSwiftTest.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		E6C720732EC9FFB70012AE18 /* ShuttleSwift */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = E6C7207F2EC9FFB80012AE18 /* Build configuration list for PBXNativeTarget "ShuttleSwift" */;
@@ -80,6 +137,10 @@
 				LastSwiftUpdateCheck = 2610;
 				LastUpgradeCheck = 2610;
 				TargetAttributes = {
+					E63906222ECA080E00235330 = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = E6C720732EC9FFB70012AE18;
+					};
 					E6C720732EC9FFB70012AE18 = {
 						CreatedOnToolsVersion = 26.1.1;
 					};
@@ -100,11 +161,19 @@
 			projectRoot = "";
 			targets = (
 				E6C720732EC9FFB70012AE18 /* ShuttleSwift */,
+				E63906222ECA080E00235330 /* ShuttleSwiftTest */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		E63906212ECA080E00235330 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		E6C720722EC9FFB70012AE18 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -115,16 +184,71 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		E6C720702EC9FFB70012AE18 /* Sources */ = {
+		E639061F2ECA080E00235330 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E6C720702EC9FFB70012AE18 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E63906322ECA093F00235330 /* StatusBarController.swift in Sources */,
+				E63906302ECA093D00235330 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		E63906282ECA080E00235330 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E6C720732EC9FFB70012AE18 /* ShuttleSwift */;
+			targetProxy = E63906272ECA080E00235330 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		E639062A2ECA080E00235330 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = molody.ShuttleSwiftTest;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ShuttleSwift.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ShuttleSwift";
+			};
+			name = Debug;
+		};
+		E639062B2ECA080E00235330 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = molody.ShuttleSwiftTest;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ShuttleSwift.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ShuttleSwift";
+			};
+			name = Release;
+		};
 		E6C7207D2EC9FFB80012AE18 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -177,7 +301,9 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_LSUIElement = NO;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				LSUIElement = YES;
 				MACOSX_DEPLOYMENT_TARGET = 26.1;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -234,7 +360,9 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_LSUIElement = NO;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				LSUIElement = YES;
 				MACOSX_DEPLOYMENT_TARGET = 26.1;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -306,6 +434,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		E63906292ECA080E00235330 /* Build configuration list for PBXNativeTarget "ShuttleSwiftTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E639062A2ECA080E00235330 /* Debug */,
+				E639062B2ECA080E00235330 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		E6C7206F2EC9FFB70012AE18 /* Build configuration list for PBXProject "ShuttleSwift" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
